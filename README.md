@@ -38,6 +38,10 @@ A one-button swing game for the browser, built mobile-first. Hold to grab an anc
 - **Ghost:** your best run's position is sampled 10 times a second and replayed with interpolation. It stores positions, not inputs.
 - **Saving:** best score and ghost are kept per daily seed in `localStorage`. Every read and write is wrapped so the game still loads if storage is blocked, but nothing will persist then.
 
+## Not built yet
+
+Streaks, leaderboards, unlockable skins and trails, weekly modifier courses, home-screen app support (PWA), and analytics.
+
 ## Built with AI
 
 The code was written by Claude (Anthropic) from my direction over many rounds. I played each build, decided what to change, and reviewed the results. The music is not AI-generated audio: the code synthesizes it live in the browser. AI is not part of the game itself.
